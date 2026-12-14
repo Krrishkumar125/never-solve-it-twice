@@ -105,3 +105,9 @@ test("Meko client sends bearer auth and the datapack id over MCP", async () => {
   assert.equal(call.headers.authorization, "Bearer placeholder-not-a-key");
   assert.equal(call.headers["mcp-session-id"], "s1");
 });
+
+test("triage routes a ticket to the specialist for its area", () => {
+  const desk = new SupportDesk(new LocalMemory());
+  assert.equal(desk.route({ area: "billing" }), "billing");
+  assert.equal(desk.route({ area: "unknown" }), "general");
+});

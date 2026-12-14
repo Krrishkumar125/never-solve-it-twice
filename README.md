@@ -35,3 +35,7 @@ The offline numbers use a fixed cost model: solving from scratch takes 6 steps a
 ## Data
 
 All tickets are synthetic.
+
+## License
+
+MIT. See LICENSE.
