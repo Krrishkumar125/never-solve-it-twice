@@ -1,0 +1,47 @@
+{
+  "context_layer": "local",
+  "tickets": 36,
+  "distinct_issues": 12,
+  "without_shared_memory": {
+    "first_time": {
+      "tickets": 12,
+      "avg_steps": 6,
+      "avg_tokens": 1250,
+      "reused": 0,
+      "correct": 12
+    },
+    "repeat": {
+      "tickets": 24,
+      "avg_steps": 6,
+      "avg_tokens": 1257,
+      "reused": 0,
+      "correct": 24
+    },
+    "total_tokens": 45172
+  },
+  "with_shared_memory": {
+    "first_time": {
+      "tickets": 12,
+      "avg_steps": 6,
+      "avg_tokens": 1250,
+      "reused": 0,
+      "correct": 12
+    },
+    "repeat": {
+      "tickets": 24,
+      "avg_steps": 3,
+      "avg_tokens": 85,
+      "reused": 24,
+      "correct": 24
+    },
+    "total_tokens": 17032
+  },
+  "reused_fixes": 24,
+  "pending_left": 0,
+  "memory_calls": {
+    "context_search": 36,
+    "memory_add": 12,
+    "conversation_add_message": 36,
+    "knowledgebase_upload": 1
+  }
+}

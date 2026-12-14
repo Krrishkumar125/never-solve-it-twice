@@ -1,0 +1,17 @@
+{
+  "name": "never-solve-it-twice",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A support desk where agents search shared memory before solving, and only approved fixes become shared memory.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "demo": "node src/cli.mjs demo",
+    "measure": "node src/cli.mjs measure",
+    "measure:meko": "node src/cli.mjs measure --meko"
+  }
+}
